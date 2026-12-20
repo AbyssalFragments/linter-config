@@ -30,7 +30,7 @@
     "check": "tsc --noEmit",
     "prepublishOnly": "npm run build",
     "lint": "oxlint . && oxfmt --check",
-    "fix": "eslint . --fix",
+    "fix": "oxlint . --fix && oxfmt",
     "format": "oxfmt",
     "lint:dev": "npm run build && npm run lint"
   },

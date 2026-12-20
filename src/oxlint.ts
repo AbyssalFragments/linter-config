@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2026 Abyssal Fragments
+ * Copyright (c) 2026 Abyssal Fragments & Code Contributors
  * SPDX-License-Identifier: MIT
  */
 
